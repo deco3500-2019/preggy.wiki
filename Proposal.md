@@ -226,21 +226,37 @@ Our products will have some impact on the following groups. First, for our targe
 The competitors of our products are some other electronic products that detect the physical condition of pregnant women. However, compared to other similar products, our products have more social attributes, and we have added the function of caring for the mental health of pregnant women. Because, we are more concerned with the user experience than our competitors, and it is easier to occupy the market.
 ## References
 [1]Ajinkya, S., Jadhav, P. R., & Srivastava, N. N. (2013). Depression during pregnancy: Prevalence and obstetric risk factors among pregnant women attending a tertiary care hospital in Navi Mumbai. Industrial psychiatry journal, 22(1), 37.
+
 [2]日本患心理疾病的年轻员工增多，原因是……. (2018, March 21). Retrieved September 3, 2019, from : https://cn.nikkei.com/career/employment/29709-2018-03-21-10-49-02.html
+
 [3]我国各类精神疾病患者超1亿抑郁症患者逐年增多-新华网(2016, October 14). Retrieved September 3, 2019, from : http://www.xinhuanet.com//politics/2016-10/14/c_1119714631.htm
+
 [4]Department of health: What is mental illness? (2007, May). Retrieved September 3, 2019, from : https://www1.health.gov.au/internet/publications/publishing.nsf/Content/mental-pubs-w-whatmen-toc~mental-pubs-w-whatmen-what
+
 [5]美媒：研究发现超过1/3女性怀孕期间患抑郁症(2016, June 28). Retrieved September 3, 2019, from : http://www.xinhuanet.com/world/2016-06/28/c_129095250.htm
+
 [6]Miller, L. (2003). Mental health in pregnancy.Gp, , 45. Retrieved from: https://search-proquest-com.ezproxy.library.uq.edu.au/docview/225185804?rfr_id=info%3Axri%2Fsid%3Aprimo
+
 [7]Mental health conditionsin pregnancy-COPE. Retrieved September 3, 2019, from : https://www.cope.org.au/expecting-a-baby/mental-health-conditions-pregnancy/
+
 [8]Abolghasemi, S., Azizi, S., Fard, M. A., Behzadi, S., & Bakhtjo, E. (2014). The effect of yoga approaches on pregnant women anxiety. Kuwait Chapter of Arabian Journal of Business and Management Review, 33(2544), 1-6. 
+
 [9]Grant, K.-A., McMahon, C., Reilly, N., & Austin, M.-P. (2010). Maternal sensitivity moderates the impact of prenatal anxiety disorder on infant mental development. Early Human Development, 86(9), 551-556. 
+
 [10]Peñacoba‐Puente, C., Carmona‐Monge, F. J., Marín‐Morales, D., & Naber, K. (2013). Coping strategies of Spanish pregnant women and their impact on anxiety and depression. Research in nursing & health, 36(1), 54-64. 
+
 [11]Matthey, S., & Ross-Hamid, C. (2011). The validity of DSM symptoms for depression and anxiety disorders during pregnancy. Journal of Affective Disorders, 133(3), 546-552. 
+
 [12]Wenzel, A., & Stuart, S. C. (2011). Anxiety in childbearing women: Diagnosis and treatment: American Psychological Association.
+
 [13]Gjerdingen, D. K., Froberg, D. G., & Fontaine, P. (1991). The effects of social support on women's health during pregnancy, labor and delivery, and the postpartum period. Family medicine, 23(5), 370-375. 
+
 [14]Desai, G., Babu, G. N., & Chandra, P. S. (2012). Unplanned pregnancies leading to psychotropic exposure in women with mental illness–Findings from a perinatal psychiatry clinic. Indian journal of psychiatry, 54(1), 59.
+
 [15]Naslund, J., Aschbrenner, K., Marsch, L., & Bartels, S. (2016). The future of mental health care: peer-to-peer support and social media. Epidemiology and psychiatric sciences, 25(2), 113-122. 
+
 [16]O'Hara, M. W., & Wisner, K. L. (2014). Perinatal mental illness: definition, description and aetiology. Best Practice & Research Clinical Obstetrics & Gynaecology, 28(1), 3-12.
+
 [17]Tew, J., Ramon, S., Slade, M., Bird, V., Melton, J., & Le Boutillier, C. (2012). Social factors and recovery from mental health difficulties: a review of the evidence. The British Journal of Social Work, 42(3), 443-460. 
 
 
