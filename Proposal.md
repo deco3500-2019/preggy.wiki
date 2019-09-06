@@ -33,6 +33,7 @@ By reading relevant literature and other resources, some insights that can guide
 Abolghasemi, S., Azizi, S., Fard, M. A., Behzadi, S., & Bakhtjo, E. (2014). The effect of yoga approaches on pregnant women anxiety. Kuwait Chapter of Arabian Journal of Business and Management Review, 33(2544), 1-6.
 
 Content:“According to the results calculated table f (df = (1, 46), f = 56.244, p <0.0005) because is smaller of the significant level of p = 0.0005 and according to the calculated F we conclude that yoga is effective in reducing trait anxiety. Also, with regard to the mean difference of two groups between experiment and control group there is about (-7.824) differences which is meaningful statically in level of 0.01. With respect to the meaning of mean differences with 0.99, expressed with confidence that the hypothesis based on yoga is effective in reducing trait anxiety, has been approved.” [8]
+
 Insight:One study showed that Yoga plays a vital role in improving physical and emotional health. By doing Yoga, pregnant women can relieve the symptoms of anxiety, pressure, depression, and postpartum melancholia. Besides, Enjoy the yoga feeling, which can help pregnant women to get down to feel the changes of body and baby. It can adjust their mood during pregnancy. For the future design, we can provide a function that guide the user to do some exercise to relieve their negative emotions to improve their mental health.
 
 **Source 2: Maternal sensitivity moderates the impact of prenatal anxiety disorder on infant mental development**
