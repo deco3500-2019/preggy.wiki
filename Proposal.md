@@ -30,6 +30,7 @@ There are many different types of mental illnesses with different degrees of sev
 By reading relevant literature and other resources, some insights that can guide our design direction in the future have emerged on how to help pregnant women improve their mental health. Tables below list the insights gained from various sources.
 
 **Source 1: The effect of yoga approaches on pregnant women anxiety**
+
 Abolghasemi, S., Azizi, S., Fard, M. A., Behzadi, S., & Bakhtjo, E. (2014). The effect of yoga approaches on pregnant women anxiety. Kuwait Chapter of Arabian Journal of Business and Management Review, 33(2544), 1-6.
 
 Content:“According to the results calculated table f (df = (1, 46), f = 56.244, p <0.0005) because is smaller of the significant level of p = 0.0005 and according to the calculated F we conclude that yoga is effective in reducing trait anxiety. Also, with regard to the mean difference of two groups between experiment and control group there is about (-7.824) differences which is meaningful statically in level of 0.01. With respect to the meaning of mean differences with 0.99, expressed with confidence that the hypothesis based on yoga is effective in reducing trait anxiety, has been approved.” [8]
@@ -44,18 +45,21 @@ Content:"...interventions focused on improving mother–infant interaction are a
 Insight:This means that we may need a conceptual design to help the interaction between mothers and children, which improves the psychological and physiological development of the baby. Based on the current prenatal education market we have learned; most products are designed to stimulate certain developments in the foetus by giving the foetus varying degrees of stimulation. Actually, pregnant women are not aware of the actual situation of the foetus. Therefore, in terms of design, we hope to provide more feedback from the foetus for those mothers, this feedback information can help users to better interact with the foetus. In this way, we hope to enhance the user (pregnant group) to experience and feel the feedback of the foetus, enhance the sensitivity to anxiety, and finally achieve the optimal fatal outcome.  
 
 **Source 3: Coping strategies of Spanish pregnant women and their impact on anxiety and depression**
+
 Peñacoba‐Puente, C., Carmona‐Monge, F. J., Marín‐Morales, D., & Naber, K. (2013). Coping strategies of Spanish pregnant women and their impact on anxiety and depression. Research in nursing & health, 36(1), 54-64.:
 Content:“We found that in the third trimester, overt emotional expression and religious coping increased symptoms of depression and anxiety, whereas social support reduced these symptoms. These results contradict those of Huizink et al. (2002), who showed that emotion‐focused coping had a positive effect, whereas problem‐focused coping had a negative effect.” [10]
 
 Insight:Previous studies showed that overt emotional expression and religious coping increased the depression and anxiety symptoms of pregnant women, but their symptoms would be significantly alleviated if they had social support, so emotionally centered support had positive effects on them. Therefore，we can design a concept that enhances social connection between pregnant women and the society.
 
 **Source 4: The validity of DSM symptoms for depression and anxiety disorders during pregnancy**
+
 Matthey, S., & Ross-Hamid, C. (2011). The validity of DSM symptoms for depression and anxiety disorders during pregnancy. Journal of Affective Disorders, 133(3), 546-552.
 Content: “66% of pregnant women who met criteria for major depression reported that a sufficient number of their symptoms were due to the normal physical changes of their pregnancy, such that they would no longer meet criteria for a diagnosis of major depression.” [11]
 
 Insight:For our survey, this article helps us to clarify the attitudes and thinking of most target users (pregnant women) about anxiety. Most of the anxiety of pregnant women comes from the consideration of the foetus. Therefore, our design direction may be more inclined to the interaction between pregnant women and foetuses, in this way to help pregnant women understand more about their own and fatal status from a physiological perspective. We can also increase the communication between pregnant women and let more professional or experienced users share their experiences and knowledge. Through these two methods, we believe that it can help pregnant women to master their current physical condition and relieve anxiety and depression.
 
 **Source 5: Anxiety in childbearing women: Diagnosis and treatment**
+
 Wenzel, A., & Stuart, S. C. (2011). Anxiety in childbearing women: Diagnosis and treatment: American Psychological Association.
 
 Content:“Many pregnant and postpartum women with psychiatric symptoms opt for psychotherapy instead of psychotropic medications, as they want to avoid exposing their baby to medication in utero or through breast milk. More than 20 years ago, Barnett and Parker (1985) demonstrated that psychotherapy targeting social support, anxiety management, self-esteem and self-confidence, and healthy parent–infant interactions was more effective than no treatment in reducing state and trait anxiety in postpartum women.” [12]
@@ -63,6 +67,7 @@ Content:“Many pregnant and postpartum women with psychiatric symptoms opt for 
 Insight:From this perspective, we are supposed to provide the psychotherapy to the reducing anxiety in pregnant women. What we need to pay more attention is to find the way to improve their self-confidence and healthy parent–infant interactions when people are during pregnancy.
 
 **Source 6: The effects of social support on women's health during pregnancy, labor and delivery, and the postpartum period**
+
 Gjerdingen, D. K., Froberg, D. G., & Fontaine, P. (1991). The effects of social support on women's health during pregnancy, labor and delivery, and the postpartum period. Family medicine, 23(5), 370-375.
 
 Content: “This review of the literature on social support and its relationship to maternal health indicates that emotional, tangible, and informational support are positively related to mothers' mental and physical health around the time of childbirth. During pregnancy, emotional and tangible support provided by the spouse and others is related to the expectant mother's mental well-being. In addition, informational support in the form of prenatal classes is related to decreased maternal physical complications during labor and delivery, and to improved physical and mental health postpartum. Mothers who have the support of a companion during labor and delivery experience fewer childbirth complications and less postpartum depression. Mothers' postpartum mental health is related to both the emotional support and practical help (eg, housework and childcare activities) provided by the husband and others. Health care providers are in a unique position to educate prospective parents about the importance of social support around the time of childbirth and may play a critical role in mobilizing support systems for new mothers.” [13]
@@ -78,6 +83,7 @@ Insight: Many women who are unintended pregnancy are more likely to suffer from 
 
 
 **Source 8: The future of mental health care: peer-to-peer support and social media**
+
 Naslund, J., Aschbrenner, K., Marsch, L., & Bartels, S. (2016). The future of mental health care: peer-to-peer support and social media. Epidemiology and psychiatric sciences, 25(2), 113-122.
 
 Content: “People with serious mental illness report benefits from interacting with peers online from greater social connectedness, feelings of group belonging and by sharing personal stories and strategies for coping with day-to-day challenges of living with a mental illness. Within online communities, individuals with serious mental illness could challenge stigma through personal empowerment and providing hope. By learning from peers online, these individuals may gain insight about important health care decisions, which could promote mental health care seeking behaviors. These individuals could also access interventions for mental and physical wellbeing delivered through social media that could incorporate mutual support between peers, help promote treatment engagement and reach a wider demographic.” [15]
@@ -95,6 +101,7 @@ Insight:The factors that cause mental illness in pregnant women are diverse. One
 
 
 **Source 10: Social factors and recovery from mental health difficulties: a review of the evidence**
+
 Tew, J., Ramon, S., Slade, M., Bird, V., Melton, J., & Le Boutillier, C. (2012). Social factors and recovery from mental health difficulties: a review of the evidence. The British Journal of Social Work, 42(3), 443-460.
 
 Content: “Research findings are explored in detail in relation to three areas that had been identified by the wider review as central to recovery: empowerment and control over one's life; connectedness (including both inter-personal relationships and social inclusion); and rebuilding positive identities (often within the context of stigma and discrimination). Out of this emerges a clearer picture of the importance of particular social factors, which starts to define a more broad-based and proactive agenda for mental health social work—with an emphasis not just on working with individuals, but also on engaging with families and communities.” [17]
