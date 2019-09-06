@@ -1,3 +1,5 @@
+
+***
 ## Introduction
 A study has shown that depression and anxiety affect about 20% of pregnant women [1]. During the pregnancy period, women are more vulnerable to depression and anxiety, especially those who have never experienced pregnancy and not mentally prepared to be a mother. Depression can potentially threaten the health and well-being of pregnant women and the unborn child. It may even lead to serious consequences such as suicide. One of the most common treatments in relieving depression is by taking antidepressants. However, like all drugs, antidepressants have side effects and carry certain risks. Therefore, taking medication during pregnancy might not be ideal for women as not only their health might be affected, the unborn child might be victimized too.
 
@@ -257,6 +259,5 @@ The competitors of our products are some other electronic products that detect t
 [16]O'Hara, M. W., & Wisner, K. L. (2014). Perinatal mental illness: definition, description and aetiology. Best Practice & Research Clinical Obstetrics & Gynaecology, 28(1), 3-12.
 
 [17]Tew, J., Ramon, S., Slade, M., Bird, V., Melton, J., & Le Boutillier, C. (2012). Social factors and recovery from mental health difficulties: a review of the evidence. The British Journal of Social Work, 42(3), 443-460. 
-
 
 
