@@ -20,14 +20,17 @@ Enter to another page by using the Main Navigation system
 Enter the page about the Report of Heart Rate
 Click the Icon of Smart Ring
 Back to the Homepage
-**task2: Forum**
+
+** Task 2: Forum**
 Enter the page of Forum by using the Main Navigation
-**task3: Check symptoms**
+
+**Task 3: Check symptoms**
 Enter the page of Symptoms
 Check the SYmptoms
 Click the icon of Fatigue
 Back to the Symptoms page
-**task4: Check the Daily Selection**
+
+** Task 4: Check the Daily Selection**
 Enter the Daily Selection by using the Main Navgation system
 Check the Daily Selection and back to the homepage
 ####5. Observation Tasks
