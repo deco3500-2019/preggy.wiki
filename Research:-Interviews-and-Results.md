@@ -3,7 +3,13 @@ After completing on our domain research in mental health issue and discovering t
 
 ### Interview
 
-There are 15 interviews and outcomes are shown [here.](https://drive.google.com/file/d/1XGgmFvS1feXhUV9G-OAiary47E4MEbEd/view?usp=sharing)The summary of the overall responses can be found [here.](https://forms.gle/RQ5dG757j6QqwgcF6)
+There are 15 interviewees, the questions and outcomes are shown [here.](https://drive.google.com/file/d/1XGgmFvS1feXhUV9G-OAiary47E4MEbEd/view?usp=sharing)The summary of the overall responses can be found [here.](https://forms.gle/RQ5dG757j6QqwgcF6)
 
-### Analysis and Evaluations
+### Outcomes and Evaluations
+
+| Factor that affect emotional Wellbeing   | Sources |
+| ------------- | ------------- |
+| Health  | Interviewee 2&3 (rating 4): "no discomforts"<br>Interviewee 5 (rating 3):"Always vomiting"<br>Interviewee 7 (rating 3):"hormonal changes and fear of unknown"<br>Interviewee 10 (rating 4):"my health condition is good"  |
+| Family  | Content Cell  |
+
 From the outcomes of the interviews, we found that many women's emotional wellbeing are highly affected by their **health conditions** and the **concerns from their partner**. During the interview, when we asked for the reasons of their ratings of their own mental wellbeing on a scale from 1 to 5 (1 being the worst and 5 being the best), those that rate themselves highly at the rate of 4 mentioned that they were happy because they did not experience much discomforts during the pregnancy period. While those that has low rating for their emotional wellbeing during pregnancy mentioned that they were in poor health conditions and experience some common pregnancy-related symptoms such as nausea and vomiting. Another factor that
