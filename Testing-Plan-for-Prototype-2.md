@@ -1,19 +1,19 @@
-####1. Goals
+#### 1. Goals
 User statisfaction with functionality
 Logic of Navigation
 Understandability
 
-#####2. Preparation
+##### 2. Preparation
 1. site: 78 - 209
 2. Participants: 6 Graduate students or undergraduates from different majors
 3. Materials:
 	The SUS form
 	A Notebook for note taking
 
-####3. Instructions
+#### 3. Instructions
 The tester asks the participant to complete required tasks. 
 
-####4 Task for Tesing
+#### 4. Task for Tesing
 **task1: Enter the App**
 Sign up a new account and enter the Homepage
 Enter to another page by using the Main Navigation system
@@ -37,7 +37,7 @@ Record the Mistakes
 
 ----
 
-####5. Observation Tables
+#### 5. Observation Tables
 
 | Test 1|    | 
 | --------   | :-----  |
@@ -88,7 +88,7 @@ Record the Mistakes
 |Task 4       |       | 
 |Task 5        |       | 
 
-####6. Analysis
+#### 6. Analysis
 All six subjects were unsure which page was our home page for two reasons. The first reason is that the design of our home page is not the same as that of other pages. With the exception of the home page, all pages contain a Main Navigation System. Users can clearly see where they are. And in terms of design, the design of the home page and other interface design is also completely different style. After a test, users are likely to forget the home page and remember only those interfaces with a uniform design style. The second reason is that the style of the, Daily Report interface is more likely to be what people think the home page should look like. Because users can view a lot of their own personal information on this page, and all the data collected by our app will be displayed on this page. So that's why users can't tell the difference between a home page and a report page.
 
 With regard to the smart ring icon, we believe that this is a hidden feature that can be easily ignored by the user, who needs the support of an external physical device to use it. So we're going to add a boot interface in the next design, and when app detects that the user has added smart ring, the interface will automatically prompt the location of the button, which will better solve the problem.
