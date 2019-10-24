@@ -5,9 +5,9 @@
 
 [2. Additional Background Research](https://github.com/deco3500-2019/preggy/wiki/Additional-Research)
 
-[3. Possible Scenarios](https://github.com/deco3500-2019/preggy/wiki/Research:-Interviews-and-Results)
+[3. Possible Scenarios](https://github.com/deco3500-2019/preggy/wiki/Possible-Scenarios)
 
-[4. Problem Space](https://github.com/deco3500-2019/preggy/wiki/Research:-Interviews-and-Results)
+[4. Problem Space](https://github.com/deco3500-2019/preggy/wiki/Problem-Space)
 
 ## Proposal
 [1. Proposal](https://github.com/deco3500-2019/preggy/wiki/Proposal)
@@ -32,11 +32,11 @@
 [1. Prototype Results Summary](https://github.com/deco3500-2019/preggy/wiki/Research:-Interviews-and-Results)
 
 ## Showcase
-[1. Preparation](https://github.com/deco3500-2019/preggy/wiki/Research:-Interviews-and-Results)
+[1. Preparation](https://github.com/deco3500-2019/preggy/wiki/Preparation)
 
 [2. Preggy Documentation](https://github.com/deco3500-2019/preggy/wiki/Research:-Interviews-and-Results)
 
-[3. How to use the Application](https://github.com/deco3500-2019/preggy/wiki/Research:-Interviews-and-Results)
+[3. How to use the Application](https://github.com/deco3500-2019/preggy/wiki/How-to-use-the-Application)
 
 [4. Future Work](https://github.com/deco3500-2019/preggy/wiki/Research:-Interviews-and-Results)
 
