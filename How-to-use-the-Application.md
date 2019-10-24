@@ -1,6 +1,6 @@
 The below link is the dynamic prototype of our Preggy Application to exhibit the social and mobile aspects of our design. Please open the link with your mobile phone.
 
-1. Open this link [Preggy application](https://paulalin91.wixsite.com/preggy)
+1. Open this link [Preggy application](https://paulalin91.wixsite.com/preggy) with your mobile phone.
 2. Click the chat bubble to start conversing with the doctor.
 3. Close the chat window with the cross on top right hand corner.
 4. Click on the "Find hospital"
