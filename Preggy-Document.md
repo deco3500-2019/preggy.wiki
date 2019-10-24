@@ -39,6 +39,7 @@ Through the discussion of social functions, after group discussion, it is necess
 ### Matt Qi
 * Design Poster
 * Assist with designs and concepts
+* Create possible scenarios
 ### Bonnie Wang
 * User testing and evaluation for Prototype 1
 * Assist in user testing for Prototype 2 
