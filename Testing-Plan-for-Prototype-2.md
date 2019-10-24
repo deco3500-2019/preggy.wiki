@@ -42,8 +42,8 @@ Record the Mistakes
 
 | Test 1|    | 
 | --------   | :-----  |
-|Task 1     | The tester did not notice the smart Ring icon on the upper right corner |  
-| Task 2    |he tester confuse the Homepage and the page of daily Report | 
+|Task 1     |The tester did not notice the smart Ring icon on the upper right corner. |  
+|Task 2     |The tester was confuse about the Homepage and the page of daily Report. | 
 |Task 3        |        | 
 |Task 4       |       | 
 |Task 5        |       | 
