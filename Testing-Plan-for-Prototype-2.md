@@ -15,7 +15,7 @@ The tester asks the participant to complete required tasks.
 
 #### 4. Task for Testing
 **Task 1: Enter the App**
-Sign up a new account and enter the Homepage
+Sign up a new account and enter the Homepage<br>
 Enter to another page by using the Main Navigation system
 Enter the page about the Report of Heart Rate
 Click the Icon of Smart Ring
