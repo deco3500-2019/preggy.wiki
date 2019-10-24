@@ -57,4 +57,4 @@ Rationale | Question | Rationale
 **6**  | Any comment | Open question to collect suggestions from users.
 **7**  | The reason for extreme scores from TAM. (if have) | The aim of the question is to have a better understanding of the results from TAM.
 
-_Table: Interview questions and rationale_
+_Table Above: Interview questions and rationale_
