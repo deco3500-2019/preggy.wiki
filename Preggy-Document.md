@@ -1,3 +1,4 @@
+## Design Process
 ### Initial research
 
 Our research direction is mainly to understand what is the anxiety disorder of pregnant women, the cause of it, and the hazards of anxiety disorders for pregnant women (for pregnant women and their own fetuses and their families). At the same time, we also investigated some existing treatment products and methods for pregnant women with anxiety and depression. Our idea is to understand the characteristics of anxiety disorders in pregnant women and the principles of treatment for anxiety disorders in pregnant women. Then we can refer to the treatment principle to a certain degree of design. In the survey, in fact, we did not find too many cases of some physical products to treat anxiety disorders in pregnant women. Most of the existing treatment methods are to treat pregnant women's anxiety and depression through professional psychological and physiological means. This makes us feel more necessary to design some physical products to interact with pregnant women. These products should be easy to operate for pregnant women, interactive, and we hope that the design can increase the sociality of the design. We also looked at the characteristics of some target users (pregnant groups), and we found these users to be very sensitive and very frustrating, which is why most pregnant women develop anxiety and depression. Therefore, in our design, we should refer to the characteristics of these users, respect and focus on the needs and experiences of the target group, in order to achieve the best treatment or relief.
@@ -23,3 +24,24 @@ The pregnant assistant is a physiological assistant during the pregnancy, which 
 Through discussion, we found that in order to simultaneously demonstrate sufficient mobility and sociality in the design, we need to design a system as a whole, which means we need to design and produce a complete smart home for testing and research. Interaction effects in mobile devices. At the same time, in terms of sociality, we need enough theoretical support to prove that sociality has a certain degree of help to alleviate the stress of pregnant women. The entire system is very complex and there are many design points to consider. This is a very difficult task for us. Through communication with Lorna, Lorna suggests that we focus on one aspect of social or mobility. After our discussion, we found that this not only eases our team work, but also allows us to focus more on one area. From the perspective of the functional perspective, we chose to be social. First of all, socially mastered enough of the main functions, including knowledge popularization, troubleshooting and experience sharing. In addition, there are some problems that we are difficult to solve in terms of mobility, such as zoning throughout the room to meet the functional requirements of mobility. We also need more physical equipment to test, which is very difficult based on the capabilities of our team members, so we have to give up the mobile design and focus on social design.
 
 Through the discussion of social functions, after group discussion, it is necessary to build a social platform for pregnant women, a professional doctor's counseling portal, a general introduction to routine knowledge, and a complete body condition monitoring and evaluation system. And these functions can be implemented in software, so our final design will tend to APP design.
+
+## Work Distribution
+### Paula (Lin Yen An)
+* Build Prototype 1 in Adobe Xd
+* Work on Prototype 2 on Sketch and Marvel
+* Build and design dynamic prototype with Wix
+* Research on existing relevant pregnancy applications
+
+### Shane Wei
+* Assisted with Poster content
+* Design on Poster
+* Planning of future work
+### Matt Qi
+* Design on Poster
+* Assist with designs and concepts
+### Bonnie Wang
+* User testing and evaluation for Prototype 1
+* Assist in user testing for Prototype 2 
+### Horace Yan
+* Create and design icons for Prototype 2
+* User testing for Prototype 2
