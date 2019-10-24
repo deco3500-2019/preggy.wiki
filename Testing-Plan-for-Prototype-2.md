@@ -26,7 +26,7 @@ Enter the page of Forum by using the Main Navigation
 
 **Task 3: Check symptoms**
 Enter the page of Symptoms
-Check the SYmptoms
+Check the Symptoms
 Click the icon of Fatigue
 Back to the Symptoms page
 
@@ -36,60 +36,45 @@ Check the Daily Selection and back to the homepage
 
 #### 5. Observation Tasks
 While the participant is doing the tasks, the tester will time and observe:
-Record the Mistakes
+Record the behaviours of users.
 
 #### Observation Tables
 
 | Test 1|    | 
 | --------   | :-----  |
-|Task 1     |The tester did not notice the smart Ring icon on the upper right corner. |  
-|Task 2     |The tester was confuse about the Homepage and the page of daily Report. | 
-|Task 3        |        | 
-|Task 4       |       | 
-|Task 5        |       | 
+|Task 1     |The user did not notice the smart Ring icon on the upper right corner. |  
+|Task 2    |The user was not sure about the icon of forum section and just clicked the icon of "earth" and successfully enter the forum. | 
+|Task 3    |  The user cannot find the symptom page from the navigation bar and the homepage..      | 
+|Task 4    |  Easily finished the task.   | 
+
 
 | Test 2|    | 
 | --------   | :-----  |
 |Task 1     |The user seemed to have some problems about finding the page about the Report of Heart Rate.  |  
-| Task 2    |The tester confuse the Homepage and other pages. The user wanted to post a blog asking questions, but we forgot to add this button  | 
-|Task 3        | The home page duplicates the icon of the main navigation bar, and the user being tested does not know which interface to click on        | 
-|Task 4       |       | 
-|Task 5        |       | 
+|Task 2    |The user confused the Homepage and other pages. The user wanted to post a blog asking questions, but we forgot to add this button.  | 
+|Task 3        | The home page duplicates the icon of the main navigation bar, and the user being tested does not know which interface to click on.      | 
+|Task 4       | Find the icon of daily seletion quickly.       | 
+
 
 | Test 3|    | 
 | --------   | :-----  |
-|Task 1     |  |  
-| Task 2    | | 
-|Task 3        |  The tester confuse the Homepage and other pages        | 
-|Task 4       |       | 
-|Task 5        |       | 
+|Task 1     | The user did not find the page of Heart Rate, he just stayed on the page of weight data.|  
+| Task 2    | When the user enter the second page of forum session, he felt confused  because of the different  question description from the homepage of the forum.| 
+|Task 3        |  The user confuse the Homepage and other pages.       | 
+|Task 4       |  Seemed not sure about the icon but successfully enter the page of daily selection by using the navigation bar.     | 
+
 
 | Test 4|    | 
 | --------   | :-----  |
-|Task 1     |  |  
-| Task 2    |The user wanted to post a blog asking questions, but we forgot to add this button  | 
-|Task 3        |       | 
-|Task 4       |  The tester confuse the Homepage and other pages      | 
-|Task 5        |       | 
+|Task 1     |Back to the previous page several times when the user enter the page of weight report, because she did not know how to switch to other report pages from current page(weight report page).  <br>Cannot find where is the icon of smart ring.</br>|  
+|Task 2    | The user wanted to post a blog asking questions, but we forgot to add this button  | 
+|Task 3    | She stayed for a while on the homepage and failed to find the symptoms button or icon.     | 
+|Task 4       |  The user was not sure about the icons between "data" and "calendar" for a while.   | 
+
 
 | Test 5|    | 
 | --------   | :-----  |
-|Task 1     |  |  
-| Task 2    | The tester confuse the Homepage and other pages | 
-|Task 3        | The home page duplicates the icon of the main navigation bar, and the user being tested does not know which interface to click on        | 
-|Task 4       |       | 
-|Task 5        |       | 
-
-
-| Test 6|    | 
-| --------   | :-----  |
-|Task 1     |  |  
-| Task 2    | The tester confuse the Homepage and other pages  | 
-|Task 3        |    | 
-|Task 4       |       | 
-|Task 5        |       | 
-
-#### 6. Analysis
-All six subjects were unsure which page was our home page for two reasons. The first reason is that the design of our home page is not the same as that of other pages. With the exception of the home page, all pages contain a Main Navigation System. Users can clearly see where they are. And in terms of design, the design of the home page and other interface design is also completely different style. After a test, users are likely to forget the home page and remember only those interfaces with a uniform design style. The second reason is that the style of the, Daily Report interface is more likely to be what people think the home page should look like. Because users can view a lot of their own personal information on this page, and all the data collected by our app will be displayed on this page. So that's why users can't tell the difference between a home page and a report page.
-
-With regard to the smart ring icon, we believe that this is a hidden feature that can be easily ignored by the user, who needs the support of an external physical device to use it. So we're going to add a boot interface in the next design, and when app detects that the user has added smart ring, the interface will automatically prompt the location of the button, which will better solve the problem.
+|Task 1     | The user spent a long time on finding the heart rate page and finally success to enter the page of heart rate and see the data report of heart rate (history log). |  
+| Task 2    | The user misunderstanded the color of the tags on the forum page, she thought the tag of current selection was red due to the questions post below.| 
+|Task 3     | The user went back to the homepage at first and tried to find where is the entrance of symtom page but failed. Then she checked each page by clicking every icons at the bottom of the navigation bar and then find the symptoms on the page of professionals.| 
+|Task 4       |  Successfully enter the page of daily selection.  | 
