@@ -37,7 +37,7 @@ Through the discussion of social functions, after group discussion, it is necess
 * Summarising Prototypes results
 * Planning of future work
 ### Matt Qi
-* Design on Poster
+* Design Poster
 * Assist with designs and concepts
 ### Bonnie Wang
 * User testing and evaluation for Prototype 1
