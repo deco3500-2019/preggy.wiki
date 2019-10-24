@@ -56,4 +56,5 @@ Rationale | Question | Rationale
 **5**  | How would you assess your satisfaction to our system on the scale 1 to 5? (1 is strongly dissatisfy, 5 is strongly satisfy) | The reason for this question is to see the usefulness of the system and its usability.
 **6**  | Any comment | Open question to collect suggestions from users.
 **7**  | The reason for extreme scores from TAM. (if have) | The aim of the question is to have a better understanding of the results from TAM.
-Table: Interview questions and rationale
+
+_Table: Interview questions and rationale_
