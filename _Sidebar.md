@@ -20,7 +20,7 @@
 [3. Testing Results](https://github.com/deco3500-2019/preggy/wiki/Prototype-1:-Results)
 
 ## Prototype 2
-[1. Prototype 2](https://github.com/deco3500-2019/preggy/wiki/Research:-Interviews-and-Results)
+[1. Prototype 2](https://github.com/deco3500-2019/preggy/wiki/Prototype-2)
 
 [2. Testing Plan](https://github.com/deco3500-2019/preggy/wiki/Research:-Interviews-and-Results)
 
