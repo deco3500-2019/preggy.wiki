@@ -43,7 +43,7 @@ Dimension | Question
 **ITO2**  |I will frequently use The Preggy app in the future.
 **ITO3**  |I will strongly recommend others to use The Preggy app.
 
-**4.Structured Interviews**
+**4.Structured Interviews **
 
 The last part of our evaluations is conducting brief interviews after other evaluations mentioned above. The aim of interview is to address the problem of user experience. The questions for the interview that have been prepared are as follows and the rationale for each question has also been demonstrated in the table below.
 
@@ -56,10 +56,4 @@ Rationale | Question | Rationale
 **5**  | How would you assess your satisfaction to our system on the scale 1 to 5? (1 is strongly dissatisfy, 5 is strongly satisfy) | The reason for this question is to see the usefulness of the system and its usability.
 **6**  | Any comment | Open question to collect suggestions from users.
 **7**  | The reason for extreme scores from TAM. (if have) | The aim of the question is to have a better understanding of the results from TAM.
-
 Table: Interview questions and rationale
-
-
-
-
-
