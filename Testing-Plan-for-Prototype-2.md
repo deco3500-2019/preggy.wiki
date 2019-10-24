@@ -50,7 +50,7 @@ Record the Mistakes
 
 | Test 2|    | 
 | --------   | :-----  |
-|Task 1     |  |  
+|Task 1     |The user seemed to have some problems about finding the page about the Report of Heart Rate.  |  
 | Task 2    |The tester confuse the Homepage and other pages. The user wanted to post a blog asking questions, but we forgot to add this button  | 
 |Task 3        | The home page duplicates the icon of the main navigation bar, and the user being tested does not know which interface to click on        | 
 |Task 4       |       | 
