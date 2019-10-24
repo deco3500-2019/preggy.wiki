@@ -30,11 +30,10 @@ Through the discussion of social functions, after group discussion, it is necess
 * Build Prototype 1 in Adobe Xd
 * Work on Prototype 2 on Sketch and Marvel
 * Build and design dynamic prototype with Wix
-* Research on existing relevant pregnancy applications
-
+* Research on existing relevant pregnancy applications for inspirations and ideas
 ### Shane Wei
-* Assisted with Poster content
-* Design on Poster
+* Assisted with Poster content and design
+* Summarising Prototypes results
 * Planning of future work
 ### Matt Qi
 * Design on Poster
