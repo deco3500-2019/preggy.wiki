@@ -29,7 +29,7 @@
 [3. Testing Results](https://github.com/deco3500-2019/preggy/wiki/Research:-Interviews-and-Results)
 
 ## Prototypes Summary
-[1. Prototype Results Summary](https://github.com/deco3500-2019/preggy/wiki/Research:-Interviews-and-Results)
+[1. Prototype Results Summary](https://github.com/deco3500-2019/preggy/wiki/Summary-of-Prototype-Result)
 
 ## Showcase
 [1. Preparation](https://github.com/deco3500-2019/preggy/wiki/Preparation)
@@ -43,5 +43,5 @@
 ## Documentation
 [1. Preggy Documentation](https://github.com/deco3500-2019/preggy/wiki/Preggy-Document)
 
-[2. Prototype Results Summary](https://github.com/deco3500-2019/preggy/wiki/Research:-Interviews-and-Results)
+[2. Prototype Results Summary](https://github.com/deco3500-2019/preggy/wiki/Summary-of-Prototype-Result)
  
