@@ -15,7 +15,7 @@
 ## Prototype 1
 [1. Prototype 1](https://github.com/deco3500-2019/preggy/wiki/Research:-Interviews-and-Results)
 
-[2. Testing Plan](https://github.com/deco3500-2019/preggy/wiki/1.-Testing-Plan-for-Prototype-One)
+[2. Testing Plan](https://github.com/deco3500-2019/preggy/wiki/Prototype-1:-Testing-Plan)
 
 [3. Testing Results](https://github.com/deco3500-2019/preggy/wiki/Research:-Interviews-and-Results)
 
