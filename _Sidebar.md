@@ -36,9 +36,11 @@
 
 [2. Preggy Documentation](https://github.com/deco3500-2019/preggy/wiki/Preggy-Document)
 
-[3. How to use the Application](https://github.com/deco3500-2019/preggy/wiki/How-to-use-the-Application)
+[3. About Preggy Application](https://github.com/deco3500-2019/preggy/wiki/About-the-Preggy-Application)
 
-[4. Future Work](https://github.com/deco3500-2019/preggy/wiki/Future-Plan)
+[4. How to use the Application](https://github.com/deco3500-2019/preggy/wiki/How-to-use-the-Application)
+
+[5. Future Work](https://github.com/deco3500-2019/preggy/wiki/Future-Plan)
 
 ## Documentation
 [1. Preggy Documentation](https://github.com/deco3500-2019/preggy/wiki/Preggy-Document)
