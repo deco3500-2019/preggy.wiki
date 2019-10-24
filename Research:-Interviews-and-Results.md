@@ -14,8 +14,14 @@ There are 15 interviewees, the questions and outcomes are shown [here.](https://
 
 From the outcomes of the interviews, we found there are two main factors that have significant impact on emotional wellbeing of pregnant women, these factors are their **health conditions** and **concerns from their family**. It has been found that those women who rated themselves positively (above the rating 3) were either in good health conditions or they were satisfied with the attentions received from their family.
 
-Another purpose of conducting the interview is to find out how important is social connections to women during pregnancy, and why these connections are important to them. The below chart shows more than half of our interviewees rated social connections as very important. This is 
+Another purpose of conducting the interview is to find out how important is social connections to women during pregnancy. The below chart shows more than half of our interviewees rated social connections as very important. This is due to the fact that many women tend to find solutions to their problems through communication with family and friends, professional doctors and online forums.
+
 ![Social Importance Chart](https://imgur.com/BGOO2Et.png)
 
-Since social connections are important, interviewees were asked on their most preferred way of communication for us to  
-![Preferred way of communication](https://imgur.com/a/d5sdv6U.png)
+| How women deal with pregnancy problems   | Sources |
+| ------------- | ------------- |
+| Communication  | - Interviewee 1: "Through communication and plan ahead"<br>- Interviewee 2 (rating 3):"I talk to family and friends"<br>- Interviewee 3:"seek advise from my gynae and communicate with my husband"<br>- Interviewee 6:"talking to others"<br>- Interviewee 8:"talk to my family"<br>- Interviewee 9:"find friends to talk to"<br>- Interviewee 10:"always communicate with my husband"<br>- Interviewee 15:"seek doctor or online advice and communicate with family"  |
+
+Interviewees were also asked on their most preferred way of communication for us to understand what is the most comfortable and convenient way for them to maintain social connections with others.
+
+![Preferred way of communication](https://imgur.com/74mTfIm.png)
