@@ -21,7 +21,7 @@ We are going to introduce following important information to each participant be
 
 First of all, we will invite users to help us complete the test. When they use our prototype, we will take note of their behaviors, emotions, expressions and other detailed information. The purpose of doing this is to get insights through that information from observation to test whether there is any problem about UI in our prototype.
 
-**3.Doing TAM evaluations**
+**3. Doing TAM evaluations**
 
 When users finish using our prototype, they will be invited to do the TAM evaluation. TAM provides two different perceived usefulness which are short-term usefulness and long-term usefulness. This time we would like to test both sides, but especially the short-term usefulness due to the particularity of our application. With regard to the test, we have chosen four factors of TAM to evaluate our system which are perceived usefulness (PU), perceived ease of use (PEOU), attitude of use (ATT), and intention to use (ITO). The detailed content of TAM evaluation is as follows:
 
@@ -43,7 +43,7 @@ Dimension | Question
 **ITO2**  |I will frequently use The Preggy app in the future.
 **ITO3**  |I will strongly recommend others to use The Preggy app.
 
-**4.Structured Interviews **
+**4. Structured Interviews**
 
 The last part of our evaluations is conducting brief interviews after other evaluations mentioned above. The aim of interview is to address the problem of user experience. The questions for the interview that have been prepared are as follows and the rationale for each question has also been demonstrated in the table below.
 
