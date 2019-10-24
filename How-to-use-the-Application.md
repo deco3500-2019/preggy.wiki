@@ -11,3 +11,5 @@ The below link is the dynamic prototype of our Preggy Application. Please open t
 8. Open the burger menu on the top right again, choose "Experience Talk". Click sign up button, click log in. Email: mother8@gmail.com, Password: 123456 
 9. Once you logged in, you can do keyword search, filter on the categories of different symptoms you are interested and sort the post based on your preference.
 10. Click into any post you wish to read, you can like, comment or share to other social media you like.
+
+The site fully exhibit the social and mobile aspects in our design concepts.
