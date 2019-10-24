@@ -1,4 +1,7 @@
-Interviews has been conducted as part of our research to find out what are the factors that affect the emotional wellbeing in women during pregnancy and the importance of social connections to them. With the data collected, we will analyse and evaluate them before ideating a design concept. 
+### About the interview
+After completing on our domain research in mental health issue and discovering the problem space of depression in pregnant women, this interview is conducted to gain deeper insights on what are some of the main factors that affect the mental wellbeing of the a women during pregnancy and how do they look for solutions when they encounter issues. With the data collected, we will to analyse and evaluate them before ideating a design concept. 
+
+### Interview
 
 There are 15 interviews and outcomes are shown [here.](https://drive.google.com/file/d/1XGgmFvS1feXhUV9G-OAiary47E4MEbEd/view?usp=sharing)The summary of the overall responses can be found [here.](https://forms.gle/RQ5dG757j6QqwgcF6)
 
