@@ -27,4 +27,4 @@ Interviewees were also asked on their most preferred way of communication for us
 ![Preferred way of communication](https://imgur.com/74mTfIm.png)
 
 ### Conclusions
-It can be seen that discomforts during pregnancy is a significant factor that will affect women's emotional wellbeing during pregnancy and when they encounter problems, they like to approach family and friends or seek advices from professional or online forums. Popular ways of communication is through texting and meet up in persons.
+It can be seen that discomforts during pregnancy is a significant factor that will affect women's emotional wellbeing during pregnancy and when they encounter problems, they like to approach family and friends or seek advices from professional or online forums. Popular ways of communication is through texting and meet up in persons. These results help us to ideate and develop our design concepts.
