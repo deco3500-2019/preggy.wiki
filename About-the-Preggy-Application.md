@@ -6,3 +6,5 @@ In addition to the professional service, we have added the finding nearby hospit
 
 Wix allows us to build a highly interactive and functional web/mobile site to host our Preggy project. It is an appropriate tool for us to showcase the dynamic parts of our prototype as the usual prototyping tools like Adobe Xd and Sketch were unable to achieve those functionalities.
 
+Click the following link to test our [Preggy Application](https://github.com/deco3500-2019/preggy/wiki/How-to-use-the-Application) built using Wix.
+
