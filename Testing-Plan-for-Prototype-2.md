@@ -3,7 +3,7 @@ User statisfaction with functionality
 Logic of Navigation
 Understandability
 
-##### 2. Preparation
+#### 2. Preparation
 1. site: 78 - 209
 2. Participants: 6 Graduate students or undergraduates from different majors
 3. Materials:
@@ -13,15 +13,15 @@ Understandability
 #### 3. Instructions
 The tester asks the participant to complete required tasks. 
 
-#### 4. Task for Tesing
-**task1: Enter the App**
+#### 4. Task for Testing
+**Task 1: Enter the App**
 Sign up a new account and enter the Homepage
 Enter to another page by using the Main Navigation system
 Enter the page about the Report of Heart Rate
 Click the Icon of Smart Ring
 Back to the Homepage
 
-** Task 2: Forum**
+**Task 2: Forum**
 Enter the page of Forum by using the Main Navigation
 
 **Task 3: Check symptoms**
@@ -30,17 +30,15 @@ Check the SYmptoms
 Click the icon of Fatigue
 Back to the Symptoms page
 
-** Task 4: Check the Daily Selection**
+**Task 4: Check the Daily Selection**
 Enter the Daily Selection by using the Main Navgation system
 Check the Daily Selection and back to the homepage
-####5. Observation Tasks
-While the participant is doing the tasks, the tester should time and boserve:
+
+#### 5. Observation Tasks
+While the participant is doing the tasks, the tester will time and observe:
 Record the Mistakes
 
-
-----
-
-#### 5. Observation Tables
+#### Observation Tables
 
 | Test 1|    | 
 | --------   | :-----  |
