@@ -34,14 +34,14 @@
 ## Showcase
 [1. Preparation](https://github.com/deco3500-2019/preggy/wiki/Preparation)
 
-[2. Preggy Documentation](https://github.com/deco3500-2019/preggy/wiki/Research:-Interviews-and-Results)
+[2. Preggy Documentation](https://github.com/deco3500-2019/preggy/wiki/Preggy-Document)
 
 [3. How to use the Application](https://github.com/deco3500-2019/preggy/wiki/How-to-use-the-Application)
 
 [4. Future Work](https://github.com/deco3500-2019/preggy/wiki/Research:-Interviews-and-Results)
 
 ## Documentation
-[1. Preggy Documentation](https://github.com/deco3500-2019/preggy/wiki/Research:-Interviews-and-Results)
+[1. Preggy Documentation](https://github.com/deco3500-2019/preggy/wiki/Preggy-Document)
 
 [2. Prototype Results Summary](https://github.com/deco3500-2019/preggy/wiki/Research:-Interviews-and-Results)
  
