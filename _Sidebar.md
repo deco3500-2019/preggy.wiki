@@ -3,7 +3,7 @@
 ## Research
 [1. Interviews and Results](https://github.com/deco3500-2019/preggy/wiki/Research:-Interviews-and-Results)
 
-[2. Additional Background Research](https://github.com/deco3500-2019/preggy/wiki/Research:-Interviews-and-Results)
+[2. Additional Background Research](https://github.com/deco3500-2019/preggy/wiki/Additional-Research)
 
 [3. Possible Scenarios](https://github.com/deco3500-2019/preggy/wiki/Research:-Interviews-and-Results)
 
