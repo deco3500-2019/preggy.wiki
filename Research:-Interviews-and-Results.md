@@ -25,3 +25,6 @@ Another purpose of conducting the interview is to find out how important is soci
 Interviewees were also asked on their most preferred way of communication for us to understand what is the most comfortable and convenient way for them to maintain social connections with others.
 
 ![Preferred way of communication](https://imgur.com/74mTfIm.png)
+
+### Conclusions
+It can be seen that discomforts during pregnancy is a significant factor that will affect women's emotional wellbeing during pregnancy and when they encounter problems, they like to approach family and friends or seek advices from professional or online forums. Popular ways of communication is through texting and meet up in persons.
