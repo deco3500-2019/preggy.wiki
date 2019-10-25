@@ -46,4 +46,5 @@
 [1. Preggy Documentation](https://github.com/deco3500-2019/preggy/wiki/Preggy-Document)
 
 [2. Prototype Results Summary](https://github.com/deco3500-2019/preggy/wiki/Summary-of-Prototype-Result)
- 
+
+[3. Reference](https://github.com/deco3500-2019/preggy/wiki/References) 
