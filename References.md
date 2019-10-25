@@ -39,3 +39,9 @@
 39.	Naslund, J., Aschbrenner, K., Marsch, L., & Bartels, S. (2016). The future of mental health care: peer-to-peer support and social media. Epidemiology and psychiatric sciences, 25(2), 113-122.
 40.	O'Hara, M. W., & Wisner, K. L. (2014). Perinatal mental illness: definition, description and aetiology. Best Practice & Research Clinical Obstetrics & Gynaecology, 28(1), 3-12.
 41.	Tew, J., Ramon, S., Slade, M., Bird, V., Melton, J., & Le Boutillier, C. (2012). Social factors and recovery from mental health difficulties: a review of the evidence. The British Journal of Social Work, 42(3), 443-460.
+42. Cox, E. Q., Raines, C., Kimmel, M., Richardson, E., Stuebe, A., & Meltzer-Brody, S. (2017). Comprehensive integrated care model to improve maternal mental health. Journal of Obstetric, Gynecologic & Neonatal Nursing, 46(6), 923-930. 
+43. Frazer, C., Hussey, L., Bosch, E., & Squire, M. (2015). Pregnancy apps: A closer look at the implications for childbirth educators. 
+44. Khan, L. (2015). Falling through the gaps: perinatal mental health and general practice. London: Centre for Mental Health. 
+45. C O'Hara, M. W., & Wisner, K. L. (2014). Perinatal mental illness: definition, description and aetiology. Best Practice & Research Clinical Obstetrics & Gynaecology, 28(1), 3-12. 
+46. Stewart, D. E. (2011). Depression during pregnancy. New England Journal of Medicine, 365(17), 1605-1611. 
+47. Prabhavale, A. (2019). Time Tracking App - Free Sketch UI Kit. Retrieved 21 October 2019, from https://www.uplabs.com/posts/time-tracking-app-free-sketch-ui-kit
