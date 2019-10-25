@@ -1,4 +1,4 @@
-##Test Resultes
+## Test Results
 #### Observation Tables
 
 | Test 1|    | 
