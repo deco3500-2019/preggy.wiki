@@ -39,6 +39,10 @@ Through the discussion of social functions, after group discussion, it is necess
 ### [Mobile application](https://paulalin91.wixsite.com/preggy)
 ![](https://imgur.com/p2cfGQB.png)
 
+## Future Improvemnet
+
+In the future, we will improve Preggy in next four aspects. Firstly, about the interface, we will re-draw the buttons of symptoms. As for the privacy issue, we will add privacy protection clauses to Preggy and periodically update the app to protect user privacy. In addition, we consider about the forum that we will strengthen the supervision of the application background and issue a title to those who make inappropriate comments. At the same time, a sensitive word shielding system will be set up to bring a more harmonious community environment to users.
+
 ## Work Distribution
 ### Paula (Lin Yen An)
 * Build Prototype 1 in Adobe Xd
