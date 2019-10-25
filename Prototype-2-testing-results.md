@@ -40,4 +40,5 @@
 |Task 3     | The user went back to the homepage at first and tried to find where is the entrance of symtom page but failed. Then she checked each page by clicking every icons at the bottom of the navigation bar and then find the symptoms on the page of professionals.| 
 |Task 4       |  Successfully enter the page of daily selection.  | 
 #### SUS Result
+
 ![](https://tva1.sinaimg.cn/large/006y8mN6ly1g8ac3n35s8j31dc0n0dke.jpg)
