@@ -36,6 +36,8 @@ Through the discussion of social functions, after group discussion, it is necess
 ### [Prototype 2](https://marvelapp.com/d0g75b4/screen/62655630)
 ![](https://imgur.com/3r6Zu0z.png)
 
+### [Mobile application](https://paulalin91.wixsite.com/preggy)
+
 ## Work Distribution
 ### Paula (Lin Yen An)
 * Build Prototype 1 in Adobe Xd
