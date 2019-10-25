@@ -28,6 +28,8 @@
 
 [3. Testing Results](https://github.com/deco3500-2019/preggy/wiki/Prototype-2-testing-results)
 
+[4. Analysis & Evaluation](https://github.com/deco3500-2019/preggy/wiki/Prototype-2:-Analysis-&-Evaluation)
+
 ## Prototypes Summary
 [1. Prototype Results Summary](https://github.com/deco3500-2019/preggy/wiki/Summary-of-Prototype-Result)
 
