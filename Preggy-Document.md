@@ -37,6 +37,7 @@ Through the discussion of social functions, after group discussion, it is necess
 ![](https://imgur.com/3r6Zu0z.png)
 
 ### [Mobile application](https://paulalin91.wixsite.com/preggy)
+![](https://imgur.com/p2cfGQB.png)
 
 ## Work Distribution
 ### Paula (Lin Yen An)
