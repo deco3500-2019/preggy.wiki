@@ -38,12 +38,13 @@ Through the discussion of social functions, after group discussion, it is necess
 * Maintaining Github
 ### Shane Wei
 * Assisted with Poster content and design
-* Summarising Prototypes results
+* Explaining the prototype 2 Summarising Prototypes results
 * Planning of future work
 ### Matt Qi
 * Design Poster
 * Assist with designs and concepts
 * Create possible scenarios
+* Editing the background research
 ### Bonnie Wang
 * User testing and evaluation for Prototype 1
 * Assist in user testing for Prototype 2 
