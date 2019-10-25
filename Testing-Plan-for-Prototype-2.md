@@ -21,10 +21,9 @@ When the user finishes  testing the prototype, a SUS evaluation form need to be 
 After doing the SUS evaluation, the whole tests for prototype 2 are done.
 
 
-
-
 ### 5. Support Materials
 Task sheet for observation
+
 **Task 1: Enter the App**
 Sign up a new account and enter the Homepage<br>
 Enter to another page by using the Main Navigation system
