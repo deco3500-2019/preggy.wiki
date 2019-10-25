@@ -36,7 +36,7 @@ From the table, we can come to a conclusion that our system score is 71.6 and it
 - I feel some steps completing a task in the Preggy App are redundant. 
 	The question with highest score is question 1, which is:
 - I think that I would like to use this system frequently in pregnant period.
-**For other questions ,some of them also perform well and show a score higher than 4**
+**For other questions,some of them also perform well and show a score higher than 4**
 - I thought the Smart Ring function was reasonably easy to use. 
 - I found the various functions in The Preggy App were well integrated. 
 - I feel the Preggy App interface is comfortable and pleasant to browse around. 
