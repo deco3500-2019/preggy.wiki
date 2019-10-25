@@ -19,13 +19,16 @@
 |      | It is hard to find the symptom page.   | “The user went back to the homepage at first and tried to find where is the entrance of symptom page but failed. Then she checked each page by clicking every icons at the bottom of the navigation bar and then find the symptoms on the page of professionals.”(From user 5)   |  Consider to add a clearer icon to enter the symptom page. |
 |   Task 4    | The icon of daily selection is not clear enough since the user may think it means a calendar.    |  “Seemed not sure about the icon but successfully enter the page of daily selection by using the navigation bar.”(From user 3)  |Adjust the icon of daily selection.   |
 |      |    | “The user was not sure about the icons between "data" and "calendar" for a while.”(From user 4) |  |
+
 ### 2. System Usability Scale  
 The System Usability Scale (SUS) tool is used to test the usability of the system. For our second prototype, we would like to use the SUS tool to measure the high fidelity scale of our system. During the SUS evaluation, the user need to answer ten questions we provided by rating on 5-point Likert scale which 1 present strongly disagree and 5 present strongly agree. The user should give the marks based on their user experience when interacting our system.  
 
 From the data from all the users, we calculated SUS score for our system. We subtract one from all values in odd item questions at first. In terms of even items, we subtract the values from five. Then, sum up the whole converted scores for each user. Finally, multiplying the current score by 2.5. The purpose of doing this is to normalize the scores. The table below displays the data with the average SUS score and the total score of our system. 
+
 ![](https://tva1.sinaimg.cn/large/006y8mN6ly1g8adfgvwfyj30sm0my440.jpg)
 ![](https://tva1.sinaimg.cn/large/006y8mN6ly1g8adhmzjjzj311409g431.jpg)
-**90 - 100 = A 80 - 89 = B 70 - 79 = C   60 - 69 = D < 60 = F **
+
+**90 - 100 = A 80 - 89 = B 70 - 79 = C   60 - 69 = D < 60 = F**
 **< 50 : Not acceptable; 50 - 70 : Marginal; > 70 : Acceptable**
 From the table, we can come to a conclusion that our system score is 71.6 and it is a C level system, which means some improvements should be made in the future for the usability of our system.
 **We can find that the question with the lowest score is question 8 with a average score of 1.5. Also, the graph indicates that there are some other questions with score under 2:**
@@ -33,9 +36,10 @@ From the table, we can come to a conclusion that our system score is 71.6 and it
 - I feel some steps completing a task in the Preggy App are redundant. 
 	The question with highest score is question 1, which is:
 - I think that I would like to use this system frequently in pregnant period.
-**For other questions ,some of them also perform well and show a score higher than 4, which are : **
+**For other questions ,some of them also perform well and show a score higher than 4**
 - I thought the Smart Ring function was reasonably easy to use. 
 - I found the various functions in The Preggy App were well integrated. 
 - I feel the Preggy App interface is comfortable and pleasant to browse around. 
+
 For the rest of the question, the table shows that the scores of them are around 3, that is to say we need to think about the response of the questions and try to find how to improve them.
 In summary, the SUS evaluation indicates whether our system is usable. We need to find the reasons of  the related problems with those get low marks, and then try to find the solution to fix them in order to provide better user experience in the future.
