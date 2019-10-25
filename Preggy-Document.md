@@ -29,6 +29,13 @@ Through discussion, we found that in order to simultaneously demonstrate suffici
 
 Through the discussion of social functions, after group discussion, it is necessary to build a social platform for pregnant women, a professional doctor's counseling portal, a general introduction to routine knowledge, and a complete body condition monitoring and evaluation system. And these functions can be implemented in software, so our final design will tend to APP design.
 
+## Prototypes
+### Prototype 1[link](https://xd.adobe.com/view/c6f4395b-624d-4499-55cc-9162733189ac-b0c5/)
+![]{https://imgur.com/FqFZT8s.png)
+
+### Prototype 2 [link](https://marvelapp.com/d0g75b4/screen/62655630)
+![](https://imgur.com/3r6Zu0z.png)
+
 ## Work Distribution
 ### Paula (Lin Yen An)
 * Build Prototype 1 in Adobe Xd
