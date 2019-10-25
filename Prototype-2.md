@@ -3,7 +3,7 @@ After testing prototype 1 by TAM evaluation method, we got a lot of feedbacks th
 
 ![](https://imgur.com/GXMrLCo.png)
 
-Link: [Preggy Prototype 2](https://marvelapp.com/d0g75b4/screen/62654710) (There are some small changes in our final prototype)
+Link: [Preggy Prototype 2](https://marvelapp.com/d0g75b4/screen/62654710)
 
 ### The changes from prototype 1 to prototype 2
 In the user experience, for the function of social in Preggy, the user presented the experience talk page is made users confused, they could not find a way to communicate with others. In addition, they believe that it is not enough to discuss common symptoms, they hope to discuss more symptoms. So, for these two problems, we adjusted the experience talk page, and added the user's questioning function to the symptoms.
