@@ -1,4 +1,4 @@
-##Testing Plan
+## Prototype 2 Testing Plan
 ### 1. Goals
 User statisfaction with functionality
 Logic of Navigation
