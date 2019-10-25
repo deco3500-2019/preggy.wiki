@@ -76,5 +76,5 @@ Record the behaviours of users.
 | --------   | :-----  |
 |Task 1     | The user spent a long time on finding the heart rate page and finally success to enter the page of heart rate and see the data report of heart rate (history log). |  
 | Task 2    | The user misunderstood the color of the tags on the forum page, she thought the tag of current selection was red due to the questions post below.| 
-|Task 3     | The user went back to the homepage at first and tried to find where is the entrance of symtom page but failed. Then she checked each page by clicking every icons at the bottom of the navigation bar and then find the symptoms on the page of professionals.| 
+|Task 3     | The user went back to the homepage at first and tried to find where is the entrance of symptom page but failed. Then she checked each page by clicking every icons at the bottom of the navigation bar and then find the symptoms on the page of professionals.| 
 |Task 4       |  Successfully enter the page of daily selection.  | 
