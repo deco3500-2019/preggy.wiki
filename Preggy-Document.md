@@ -1,3 +1,7 @@
+## Conference Poster
+
+![poster](https://imgur.com/kCechnR.png)
+
 ## Design Process
 ### Initial research
 
