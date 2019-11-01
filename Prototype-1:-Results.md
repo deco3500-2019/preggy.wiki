@@ -49,20 +49,20 @@ Users | Notes
 Dimension  | Question | User 1 | User 2 | User 3 | User 4 | User 5
 ------------- | -------------| -------------| -------------| -------------| -------------| -------------
 **PU1**  | I can accomplish signing up and logging in using The Preggy app. | 4 | 4 | 4 | 4 | 4
-**PU2**  | I can get suggestions from professionals more quickly by using The Preggy app. | 4 | 4 | 4 | 4 | 4
-**PU3**  | The Preggy app enhances my effectiveness in checking physical condition. | 4 | 4 | 4 | 4 | 4
-**PU4**  | The Preggy app enhances my efficiency in relieving confusion of symptoms during pregnancy.| 4 | 4 | 4 | 4 | 4
-**PU5**  |The Preggy app enables me to communicate with other experienced people when I am confused. | 4 | 4 | 4 | 4 | 4
-**PU6**  | Overall, I find The Preggy app useful. | 4 | 4 | 4 | 4 | 4
-**PEOU1**  | Learning to use The Preggy app is easy for me. | 4 | 4 | 4 | 4 | 4
-**PEOU2**  | It is easy to use The Preggy app to help me learn more about pregnancy.  | 4 | 4 | 4 | 4 | 4
-**PEOU3**  | Overall, I believe The Preggy app is easy to use. | 4 | 4 | 4 | 4 | 4
-**ATT1**  | In my opinion, it is desirable to use The Preggy app.| 4 | 4 | 4 | 4 | 4
+**PU2**  | I can get suggestions from professionals more quickly by using The Preggy app. | 2 | 3 | 3 | 4 | 3
+**PU3**  | The Preggy app enhances my effectiveness in checking physical condition. | 3 | 3 | 4 | 3 | 3
+**PU4**  | The Preggy app enhances my efficiency in relieving confusion of symptoms during pregnancy.| 4 | 4 | 4 | 3 | 4
+**PU5**  |The Preggy app enables me to communicate with other experienced people when I am confused. | 4 | 4 | 3 | 4 | 4
+**PU6**  | Overall, I find The Preggy app useful. | 4 | 3 | 4 | 3 | 4
+**PEOU1**  | Learning to use The Preggy app is easy for me. | 2 | 4 | 4 | 3 | 4
+**PEOU2**  | It is easy to use The Preggy app to help me learn more about pregnancy.  | 2 | 4 | 4 | 4 | 4
+**PEOU3**  | Overall, I believe The Preggy app is easy to use. | 2 | 4 | 4 | 4 | 3
+**ATT1**  | In my opinion, it is desirable to use The Preggy app.| 4 | 3 | 4 | 4 | 4
 **ATT2**  | I think it is good for me to use The Preggy app.| 4 | 4 | 4 | 4 | 4
-**ATT3**  | Overall, my attitude towards The Preggy app is favourable.| 4 | 4 | 4 | 4 | 4
-**ITO1**  | I will use The Preggy app on a regular basis in the future.| 4 | 4 | 4 | 4 | 4
-**ITO2**  | I will frequently use The Preggy app in the future.| 4 | 4 | 4 | 4 | 4
-**ITO3**  | I will strongly recommend others to use The Preggy app.| 4 | 4 | 4 | 4 | 4
+**ATT3**  | Overall, my attitude towards The Preggy app is favourable.| 4 | 2 | 4 | 4 | 3
+**ITO1**  | I will use The Preggy app on a regular basis in the future.| 1 | 2 | 2 | 4 | 3
+**ITO2**  | I will frequently use The Preggy app in the future.| 2 | 2 | 1 | 3 | 3
+**ITO3**  | I will strongly recommend others to use The Preggy app.| 3 | 3 | 2 | 3 | 4
 
 **(2) Distribution of responses**
 
