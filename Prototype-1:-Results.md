@@ -40,7 +40,7 @@ Users | Notes
 | |-	Back to previous page when she saw the tags of symptoms;
 | |-	Then come back and try to find the discussion page;
 | |-	On the page that is after clicking “more suggestions”, she wanted to find the navigation bar to enter insights page directly;
-| |-	Filled in the fata on insight page and save the data;
+| |-	Filled in the data on insight page and save the data;
 | |-	Saw the insights successfully.
 
 #### 2. TAM Evaluations
