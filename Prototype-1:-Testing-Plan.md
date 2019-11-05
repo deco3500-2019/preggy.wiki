@@ -54,7 +54,7 @@ Rationale | Question | Rationale
 **3**  | Do you like the functionality of the system? | The question aims to find how valuable our system is from user experience 
 **4**  | Do you think that the application protects your privacy? | This question aims to test the users on the credibility of our system.
 **5**  | How would you assess your satisfaction to our system on the scale 1 to 5? (1 is strongly dissatisfy, 5 is strongly satisfy) | The reason for this question is to see the usefulness of the system and its usability.
-**6**  | Any comment | Open question to collect suggestions from users.
+**6**  | Do you think by using our app will improve your mental wellbeing during pregnancy? Any other comment? | Open question to collect suggestions from users.
 **7**  | The reason for extreme scores from TAM. (if have) | The aim of the question is to have a better understanding of the results from TAM.
 
 _Table Above: Interview questions and rationale_
