@@ -17,7 +17,7 @@ We are going to introduce following important information to each participant be
 (3). Data may be collected through different types of evaluation methods which include observation, TAM and interview. 
 (4). Data will be used to provide feedback based on our prototype. Therefore, it will be included in our project report.
 
-**2. Conducting bsercations**
+**2. Conducting observations**
 
 First of all, we will invite users to help us complete the test. When they use our prototype, we will take note of their behaviors, emotions, expressions and other detailed information. The purpose of doing this is to get insights through that information from observation to test whether there is any problem about UI in our prototype.
 
