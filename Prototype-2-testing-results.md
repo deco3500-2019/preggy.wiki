@@ -21,7 +21,7 @@
 | --------   | :-----  |
 |Task 1     | The user did not find the page of Heart Rate, he just stayed on the page of weight data.|  
 | Task 2    | When the user enter the second page of forum session, he felt confused  because of the different  question description from the homepage of the forum.| 
-|Task 3        |  The user confuse the Homepage and other pages.       | 
+|Task 3        |  The user confused about the Homepage and other pages.       | 
 |Task 4       |  Seemed not sure about the icon but successfully enter the page of daily selection by using the navigation bar.     | 
 
 
@@ -36,9 +36,16 @@
 | Test 5|    | 
 | --------   | :-----  |
 |Task 1     | The user spent a long time on finding the heart rate page and finally success to enter the page of heart rate and see the data report of heart rate (history log). |  
-| Task 2    | The user misunderstanded the color of the tags on the forum page, she thought the tag of current selection was red due to the questions post below.| 
-|Task 3     | The user went back to the homepage at first and tried to find where is the entrance of symtom page but failed. Then she checked each page by clicking every icons at the bottom of the navigation bar and then find the symptoms on the page of professionals.| 
+| Task 2    | The user misunderstood the color of the tags on the forum page, she thought the tag of current selection was red due to the questions post below.| 
+|Task 3     | The user went back to the homepage at first and tried to find where is the entrance of symptom page but failed. Then she checked each page by clicking every icons at the bottom of the navigation bar and then find the symptoms on the page of professionals.| 
 |Task 4       |  Successfully enter the page of daily selection.  | 
+
+| Test 6|    | 
+| --------   | :-----  |
+|Task 1     | The user performed the task smoothly. |  
+| Task 2    | Not much issue.| 
+|Task 3     | Entered the symptom page from the symptom button in home page.| 
+|Task 4       |  Hesitated for a while and randomly click onto the last icon.  |
 #### SUS Result
 
 ![](https://tva1.sinaimg.cn/large/006y8mN6ly1g8ac3n35s8j31dc0n0dke.jpg)
