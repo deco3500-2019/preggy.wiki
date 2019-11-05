@@ -88,15 +88,13 @@ In conclusion, from the users distribution responses chart and the graph of dist
 |  | “I did not see any policy description on the pages, so I am not sure about this.” (From user 2)  |    |
 |  | “No. I cannot say it protects my privacy because I cannot find any description about privacy.” (From user 3)  |    |
 |  | “I am not sure, but I think in the function of experience talk, there may be some rules about the privacy.” (From user 5)|    |
-| **Q5**Average: 3 | some wordy text | Some details need to be improve.|
-|    | 3. (From user 1)   |   |
+| **Q5** Average: 3 | 3. (From user 1) | Some details need to be improve.|
 |    | 2. (From user 2)   |   |
 |    | 4. (From user 3)   |   |
 | |3. (From user 4)| |
 | |3. (From user 5) | |
-| col 3 is      | some wordy text | $1600 |
-| col 2 is      | centered        |   $12 |
-| **Q6**The user did not satisfy with interface design. | “Redesign the interface.” (From user 1)     |  Redesign the user interface. |
+| **Q6** The user did not satisfy with interface design. | “Redesign the interface.” (From user 1)     |  Redesign the user interface. |
+| | “Adjust the visual design.” (From user 3)  |  |
 | More ways to sign up/log in.    | “Sign in by the third social account.” (From user 2)|   |
 |  Text description is not clear enough.  | “professional: rate the doctors by using star icons.” (From user 2)|  Change text descriptions to graphic elements. |
 |  Privacy issue.  | “Provide more information to show privacy protection.” (From user 3)|  Provide content about privacy on the pages. |
@@ -105,7 +103,7 @@ In conclusion, from the users distribution responses chart and the graph of dist
 |  The user did not satisfy with design of experience talk page.  | “Redesign the experience talk, it made me confused when I saw the page, I cannot quickly find where I can pose my comments and where I can communicate with other users.” (From user 5)|  Improve the experience talk session to make it clearer. |
 |  The logical relations between data and insights.  | “In insights page, I think it should not include data input step, data should be display on another page.” (From user 5) | Consider create a new page for displaying data.   |
 |   The user hoped the system can check the data automatically. | “For the data, you can add the function of auto-detection so that the user does not input every data themselves.” (From user 5)| Think about the solutions for auto-detection.  |
-|  ** Q7**ITO1&2 problems  |“In terms of ITO1&2, I would like to choose to attend some course instead of using app.”(From user 1)| It is hard to adjust due to the target audience of our app.  |
+| **Q7** ITO1&2 problems  |“In terms of ITO1&2, I would like to choose to attend some course instead of using app.”(From user 1)| It is hard to adjust due to the target audience of our app.  |
 |    | “For ITO1&2, I think I will use the app when I have some problem.” (From user 2)|   |
 |    | “For ITO questions, I think I may not use it frequently because I am not always a pregnant woman. I think I will use the app only when I have some questions during pregnancy.” (From user 3)|   |
 |   ATT3 problems | “For ATT3, I think the concept is good, but many details should be improved.“(From user 2)|  Fix the problems that collected from users to improve the user experience. |
